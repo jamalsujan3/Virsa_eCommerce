@@ -1,0 +1,8 @@
+{
+  "name": "Remix VIRSA - Premium E-Commerce 2",
+  "description": "A luxury minimal e-commerce storefront for VIRSA premium traditional menswear, featuring curated categories, frictionless checkout, and an administrative dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
